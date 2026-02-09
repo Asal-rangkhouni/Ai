@@ -1,0 +1,24 @@
+1. SyntaxError :vaghti dastorat python ro eshtebah type koni ya az ghavaed zabani estefade nakoni
+
+2. IndentationError : vaghti to raftegi eshtebah bashe
+
+3.TypeError: vaghti amaliati ro roy noe dade eshtebah anjam bedi  #"2" + 3
+
+4.NameError : vaghti motaghayeri ke vojod nadare seda bezani #print(k)
+
+5.ValueError : vaghti meghdari be tabe bedi ke ghabol nemikone #int("ab")
+
+6.IndexError : vaghti ke be andis list ya reshte dastresi gheyr mojaz dashte bahi
+
+7.KeyError : vaghti key to dictionary vojod nadare ro bekhay dastresi peyda koni
+
+8.AttributeError : vaghti method ya vizhegi az yek shey ke vojod nadarad ro bekhay seda bezani
+
+9.ImportError : vaghti mazhol ya pakeyji ke mikhay import koni vojod nadare
+
+10.ZeroDivisionError : taghsim bar sefr #5/0
+
+11.OverflowError : vaghti adadi kheyli bozorg bashe va pardazesh nashe
+
+12.FileNotFoundError : vaghti bekhay fili baz koni va masir eshtebah bashe
+
